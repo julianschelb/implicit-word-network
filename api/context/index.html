@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -57,7 +57,7 @@
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -1743,12 +1743,12 @@ many edges are pooled into batches of this size.</p>
 
 <details class="example" open>
   <summary>Example</summary>
-  <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">implicit_word_network</span><span class="w"> </span><span class="kn">import</span> <span class="n">ContextualEdgeClusterer</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="n">clusterer</span> <span class="o">=</span> <span class="n">ContextualEdgeClusterer</span><span class="p">(</span><span class="n">eps</span><span class="o">=</span><span class="mf">0.4</span><span class="p">)</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="n">clusters</span> <span class="o">=</span> <span class="n">clusterer</span><span class="o">.</span><span class="n">cluster_edge</span><span class="p">(</span><span class="n">network</span><span class="p">,</span> <span class="p">(</span><span class="s2">"Feynman"</span><span class="p">,</span> <span class="s2">"PERSON"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"Caltech"</span><span class="p">,</span> <span class="s2">"ORG"</span><span class="p">))</span>
-<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="k">for</span> <span class="n">cluster</span> <span class="ow">in</span> <span class="n">clusters</span><span class="p">:</span>
-<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">cluster</span><span class="o">.</span><span class="n">size</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">cluster</span><span class="o">.</span><span class="n">weight</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="n">cluster</span><span class="o">.</span><span class="n">contexts</span><span class="p">[</span><span class="mi">0</span><span class="p">][:</span><span class="mi">60</span><span class="p">])</span>
+  <div class="highlight"><pre><span></span><code><a id="implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-1" name="implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-1" href="#implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">implicit_word_network</span><span class="w"> </span><span class="kn">import</span> <span class="n">ContextualEdgeClusterer</span>
+<a id="implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-2" name="implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-2" href="#implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-2"></a>
+<a id="implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-3" name="implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-3" href="#implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-3"></a><span class="n">clusterer</span> <span class="o">=</span> <span class="n">ContextualEdgeClusterer</span><span class="p">(</span><span class="n">eps</span><span class="o">=</span><span class="mf">0.4</span><span class="p">)</span>
+<a id="implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-4" name="implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-4" href="#implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-4"></a><span class="n">clusters</span> <span class="o">=</span> <span class="n">clusterer</span><span class="o">.</span><span class="n">cluster_edge</span><span class="p">(</span><span class="n">network</span><span class="p">,</span> <span class="p">(</span><span class="s2">"Feynman"</span><span class="p">,</span> <span class="s2">"PERSON"</span><span class="p">),</span> <span class="p">(</span><span class="s2">"Caltech"</span><span class="p">,</span> <span class="s2">"ORG"</span><span class="p">))</span>
+<a id="implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-5" name="implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-5" href="#implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-5"></a><span class="k">for</span> <span class="n">cluster</span> <span class="ow">in</span> <span class="n">clusters</span><span class="p">:</span>
+<a id="implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-6" name="implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-6" href="#implicit_word_network.context.clustering.ContextualEdgeClusterer--__codelineno-0-6"></a>    <span class="nb">print</span><span class="p">(</span><span class="n">cluster</span><span class="o">.</span><span class="n">size</span><span class="p">,</span> <span class="nb">round</span><span class="p">(</span><span class="n">cluster</span><span class="o">.</span><span class="n">weight</span><span class="p">,</span> <span class="mi">2</span><span class="p">),</span> <span class="n">cluster</span><span class="o">.</span><span class="n">contexts</span><span class="p">[</span><span class="mi">0</span><span class="p">][:</span><span class="mi">60</span><span class="p">])</span>
 </code></pre></div>
 </details>
 
@@ -2478,11 +2478,11 @@ equals the dot product.</p>
 
 <details class="example" open>
   <summary>Example</summary>
-  <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">implicit_word_network</span><span class="w"> </span><span class="kn">import</span> <span class="n">SentenceTransformerEmbedder</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="n">embedder</span> <span class="o">=</span> <span class="n">SentenceTransformerEmbedder</span><span class="p">(</span><span class="s2">"sentence-transformers/multi-qa-distilbert-cos-v1"</span><span class="p">)</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="n">vectors</span> <span class="o">=</span> <span class="n">embedder</span><span class="o">.</span><span class="n">encode</span><span class="p">([</span><span class="s2">"Feynman received the Nobel Prize."</span><span class="p">])</span>
-<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="nb">print</span><span class="p">(</span><span class="n">vectors</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>  <span class="c1"># (1, 768)</span>
+  <div class="highlight"><pre><span></span><code><a id="implicit_word_network.context.embedders.SentenceTransformerEmbedder--__codelineno-0-1" name="implicit_word_network.context.embedders.SentenceTransformerEmbedder--__codelineno-0-1" href="#implicit_word_network.context.embedders.SentenceTransformerEmbedder--__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">implicit_word_network</span><span class="w"> </span><span class="kn">import</span> <span class="n">SentenceTransformerEmbedder</span>
+<a id="implicit_word_network.context.embedders.SentenceTransformerEmbedder--__codelineno-0-2" name="implicit_word_network.context.embedders.SentenceTransformerEmbedder--__codelineno-0-2" href="#implicit_word_network.context.embedders.SentenceTransformerEmbedder--__codelineno-0-2"></a>
+<a id="implicit_word_network.context.embedders.SentenceTransformerEmbedder--__codelineno-0-3" name="implicit_word_network.context.embedders.SentenceTransformerEmbedder--__codelineno-0-3" href="#implicit_word_network.context.embedders.SentenceTransformerEmbedder--__codelineno-0-3"></a><span class="n">embedder</span> <span class="o">=</span> <span class="n">SentenceTransformerEmbedder</span><span class="p">(</span><span class="s2">"sentence-transformers/multi-qa-distilbert-cos-v1"</span><span class="p">)</span>
+<a id="implicit_word_network.context.embedders.SentenceTransformerEmbedder--__codelineno-0-4" name="implicit_word_network.context.embedders.SentenceTransformerEmbedder--__codelineno-0-4" href="#implicit_word_network.context.embedders.SentenceTransformerEmbedder--__codelineno-0-4"></a><span class="n">vectors</span> <span class="o">=</span> <span class="n">embedder</span><span class="o">.</span><span class="n">encode</span><span class="p">([</span><span class="s2">"Feynman received the Nobel Prize."</span><span class="p">])</span>
+<a id="implicit_word_network.context.embedders.SentenceTransformerEmbedder--__codelineno-0-5" name="implicit_word_network.context.embedders.SentenceTransformerEmbedder--__codelineno-0-5" href="#implicit_word_network.context.embedders.SentenceTransformerEmbedder--__codelineno-0-5"></a><span class="nb">print</span><span class="p">(</span><span class="n">vectors</span><span class="o">.</span><span class="n">shape</span><span class="p">)</span>  <span class="c1"># (1, 768)</span>
 </code></pre></div>
 </details>
 
@@ -2760,10 +2760,10 @@ Cluster labels are numbered <code>0, 1, ...</code> in order of first appearance.
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
       

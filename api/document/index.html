@@ -23,7 +23,7 @@
       
       
       <link rel="icon" href="../../assets/images/favicon.png">
-      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.7.7">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.8.3">
     
     
       
@@ -31,10 +31,10 @@
       
     
     
-      <link rel="stylesheet" href="../../assets/stylesheets/main.ec1eaa64.min.css">
+      <link rel="stylesheet" href="../../assets/stylesheets/main.57a0d79d.min.css">
       
         
-        <link rel="stylesheet" href="../../assets/stylesheets/palette.ab4e12ef.min.css">
+        <link rel="stylesheet" href="../../assets/stylesheets/palette.fb2fffe2.min.css">
       
       
 
@@ -57,7 +57,7 @@
     
       <link rel="stylesheet" href="../../stylesheets/extra.css">
     
-    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    <script>__md_scope=new URL("../..",location),__md_hash=e=>[...e].reduce((e,_)=>(e<<5)-e+_.charCodeAt(0),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
     
       
 
@@ -1574,11 +1574,11 @@ publication date).</p>
 
 <details class="example" open>
   <summary>Example</summary>
-  <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">implicit_word_network</span><span class="w"> </span><span class="kn">import</span> <span class="n">Document</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="n">doc</span> <span class="o">=</span> <span class="n">Document</span><span class="p">(</span><span class="s2">"Feynman received the Nobel Prize in 1965."</span><span class="p">,</span> <span class="nb">id</span><span class="o">=</span><span class="s2">"feynman"</span><span class="p">)</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="nb">print</span><span class="p">(</span><span class="n">doc</span><span class="o">.</span><span class="n">id</span><span class="p">)</span>         <span class="c1"># "feynman"</span>
-<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="nb">print</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">doc</span><span class="p">))</span>       <span class="c1"># number of characters</span>
+  <div class="highlight"><pre><span></span><code><a id="implicit_word_network.document.Document--__codelineno-0-1" name="implicit_word_network.document.Document--__codelineno-0-1" href="#implicit_word_network.document.Document--__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">implicit_word_network</span><span class="w"> </span><span class="kn">import</span> <span class="n">Document</span>
+<a id="implicit_word_network.document.Document--__codelineno-0-2" name="implicit_word_network.document.Document--__codelineno-0-2" href="#implicit_word_network.document.Document--__codelineno-0-2"></a>
+<a id="implicit_word_network.document.Document--__codelineno-0-3" name="implicit_word_network.document.Document--__codelineno-0-3" href="#implicit_word_network.document.Document--__codelineno-0-3"></a><span class="n">doc</span> <span class="o">=</span> <span class="n">Document</span><span class="p">(</span><span class="s2">"Feynman received the Nobel Prize in 1965."</span><span class="p">,</span> <span class="nb">id</span><span class="o">=</span><span class="s2">"feynman"</span><span class="p">)</span>
+<a id="implicit_word_network.document.Document--__codelineno-0-4" name="implicit_word_network.document.Document--__codelineno-0-4" href="#implicit_word_network.document.Document--__codelineno-0-4"></a><span class="nb">print</span><span class="p">(</span><span class="n">doc</span><span class="o">.</span><span class="n">id</span><span class="p">)</span>         <span class="c1"># "feynman"</span>
+<a id="implicit_word_network.document.Document--__codelineno-0-5" name="implicit_word_network.document.Document--__codelineno-0-5" href="#implicit_word_network.document.Document--__codelineno-0-5"></a><span class="nb">print</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">doc</span><span class="p">))</span>       <span class="c1"># number of characters</span>
 </code></pre></div>
 </details>
 
@@ -1659,18 +1659,18 @@ identifiers must be unique inside a corpus.</p>
 
 <details class="example" open>
   <summary>Example</summary>
-  <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">implicit_word_network</span><span class="w"> </span><span class="kn">import</span> <span class="n">Corpus</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="n">corpus</span> <span class="o">=</span> <span class="n">Corpus</span><span class="o">.</span><span class="n">from_texts</span><span class="p">([</span><span class="s2">"First document."</span><span class="p">,</span> <span class="s2">"Second document."</span><span class="p">])</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="nb">print</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">corpus</span><span class="p">))</span>          <span class="c1"># 2</span>
-<a id="__codelineno-0-5" name="__codelineno-0-5" href="#__codelineno-0-5"></a><span class="nb">print</span><span class="p">(</span><span class="n">corpus</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">text</span><span class="p">)</span>       <span class="c1"># "First document."</span>
-<a id="__codelineno-0-6" name="__codelineno-0-6" href="#__codelineno-0-6"></a><span class="nb">print</span><span class="p">(</span><span class="n">corpus</span><span class="o">.</span><span class="n">ids</span><span class="p">())</span>         <span class="c1"># [0, 1]</span>
-<a id="__codelineno-0-7" name="__codelineno-0-7" href="#__codelineno-0-7"></a>
-<a id="__codelineno-0-8" name="__codelineno-0-8" href="#__codelineno-0-8"></a><span class="c1"># Load one document per non-empty line</span>
-<a id="__codelineno-0-9" name="__codelineno-0-9" href="#__codelineno-0-9"></a><span class="n">corpus</span> <span class="o">=</span> <span class="n">Corpus</span><span class="o">.</span><span class="n">from_txt</span><span class="p">(</span><span class="s2">"documents.txt"</span><span class="p">)</span>
-<a id="__codelineno-0-10" name="__codelineno-0-10" href="#__codelineno-0-10"></a>
-<a id="__codelineno-0-11" name="__codelineno-0-11" href="#__codelineno-0-11"></a><span class="c1"># Load from CSV (needs a text column; other columns become metadata)</span>
-<a id="__codelineno-0-12" name="__codelineno-0-12" href="#__codelineno-0-12"></a><span class="n">corpus</span> <span class="o">=</span> <span class="n">Corpus</span><span class="o">.</span><span class="n">from_csv</span><span class="p">(</span><span class="s2">"documents.csv"</span><span class="p">,</span> <span class="n">text_column</span><span class="o">=</span><span class="s2">"text"</span><span class="p">,</span> <span class="n">id_column</span><span class="o">=</span><span class="s2">"doc_id"</span><span class="p">)</span>
+  <div class="highlight"><pre><span></span><code><a id="implicit_word_network.document.Corpus--__codelineno-0-1" name="implicit_word_network.document.Corpus--__codelineno-0-1" href="#implicit_word_network.document.Corpus--__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">implicit_word_network</span><span class="w"> </span><span class="kn">import</span> <span class="n">Corpus</span>
+<a id="implicit_word_network.document.Corpus--__codelineno-0-2" name="implicit_word_network.document.Corpus--__codelineno-0-2" href="#implicit_word_network.document.Corpus--__codelineno-0-2"></a>
+<a id="implicit_word_network.document.Corpus--__codelineno-0-3" name="implicit_word_network.document.Corpus--__codelineno-0-3" href="#implicit_word_network.document.Corpus--__codelineno-0-3"></a><span class="n">corpus</span> <span class="o">=</span> <span class="n">Corpus</span><span class="o">.</span><span class="n">from_texts</span><span class="p">([</span><span class="s2">"First document."</span><span class="p">,</span> <span class="s2">"Second document."</span><span class="p">])</span>
+<a id="implicit_word_network.document.Corpus--__codelineno-0-4" name="implicit_word_network.document.Corpus--__codelineno-0-4" href="#implicit_word_network.document.Corpus--__codelineno-0-4"></a><span class="nb">print</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">corpus</span><span class="p">))</span>          <span class="c1"># 2</span>
+<a id="implicit_word_network.document.Corpus--__codelineno-0-5" name="implicit_word_network.document.Corpus--__codelineno-0-5" href="#implicit_word_network.document.Corpus--__codelineno-0-5"></a><span class="nb">print</span><span class="p">(</span><span class="n">corpus</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">text</span><span class="p">)</span>       <span class="c1"># "First document."</span>
+<a id="implicit_word_network.document.Corpus--__codelineno-0-6" name="implicit_word_network.document.Corpus--__codelineno-0-6" href="#implicit_word_network.document.Corpus--__codelineno-0-6"></a><span class="nb">print</span><span class="p">(</span><span class="n">corpus</span><span class="o">.</span><span class="n">ids</span><span class="p">())</span>         <span class="c1"># [0, 1]</span>
+<a id="implicit_word_network.document.Corpus--__codelineno-0-7" name="implicit_word_network.document.Corpus--__codelineno-0-7" href="#implicit_word_network.document.Corpus--__codelineno-0-7"></a>
+<a id="implicit_word_network.document.Corpus--__codelineno-0-8" name="implicit_word_network.document.Corpus--__codelineno-0-8" href="#implicit_word_network.document.Corpus--__codelineno-0-8"></a><span class="c1"># Load one document per non-empty line</span>
+<a id="implicit_word_network.document.Corpus--__codelineno-0-9" name="implicit_word_network.document.Corpus--__codelineno-0-9" href="#implicit_word_network.document.Corpus--__codelineno-0-9"></a><span class="n">corpus</span> <span class="o">=</span> <span class="n">Corpus</span><span class="o">.</span><span class="n">from_txt</span><span class="p">(</span><span class="s2">"documents.txt"</span><span class="p">)</span>
+<a id="implicit_word_network.document.Corpus--__codelineno-0-10" name="implicit_word_network.document.Corpus--__codelineno-0-10" href="#implicit_word_network.document.Corpus--__codelineno-0-10"></a>
+<a id="implicit_word_network.document.Corpus--__codelineno-0-11" name="implicit_word_network.document.Corpus--__codelineno-0-11" href="#implicit_word_network.document.Corpus--__codelineno-0-11"></a><span class="c1"># Load from CSV (needs a text column; other columns become metadata)</span>
+<a id="implicit_word_network.document.Corpus--__codelineno-0-12" name="implicit_word_network.document.Corpus--__codelineno-0-12" href="#implicit_word_network.document.Corpus--__codelineno-0-12"></a><span class="n">corpus</span> <span class="o">=</span> <span class="n">Corpus</span><span class="o">.</span><span class="n">from_csv</span><span class="p">(</span><span class="s2">"documents.csv"</span><span class="p">,</span> <span class="n">text_column</span><span class="o">=</span><span class="s2">"text"</span><span class="p">,</span> <span class="n">id_column</span><span class="o">=</span><span class="s2">"doc_id"</span><span class="p">)</span>
 </code></pre></div>
 </details>
 
@@ -2623,10 +2623,10 @@ next free integer is used when omitted.</p>
 
 <details class="example" open>
   <summary>Example</summary>
-  <div class="highlight"><pre><span></span><code><a id="__codelineno-0-1" name="__codelineno-0-1" href="#__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">implicit_word_network</span><span class="w"> </span><span class="kn">import</span> <span class="n">load_example_corpus</span>
-<a id="__codelineno-0-2" name="__codelineno-0-2" href="#__codelineno-0-2"></a>
-<a id="__codelineno-0-3" name="__codelineno-0-3" href="#__codelineno-0-3"></a><span class="n">corpus</span> <span class="o">=</span> <span class="n">load_example_corpus</span><span class="p">()</span>
-<a id="__codelineno-0-4" name="__codelineno-0-4" href="#__codelineno-0-4"></a><span class="nb">print</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">corpus</span><span class="p">),</span> <span class="n">corpus</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">text</span><span class="p">[:</span><span class="mi">60</span><span class="p">])</span>
+  <div class="highlight"><pre><span></span><code><a id="implicit_word_network.datasets.load_example_corpus--__codelineno-0-1" name="implicit_word_network.datasets.load_example_corpus--__codelineno-0-1" href="#implicit_word_network.datasets.load_example_corpus--__codelineno-0-1"></a><span class="kn">from</span><span class="w"> </span><span class="nn">implicit_word_network</span><span class="w"> </span><span class="kn">import</span> <span class="n">load_example_corpus</span>
+<a id="implicit_word_network.datasets.load_example_corpus--__codelineno-0-2" name="implicit_word_network.datasets.load_example_corpus--__codelineno-0-2" href="#implicit_word_network.datasets.load_example_corpus--__codelineno-0-2"></a>
+<a id="implicit_word_network.datasets.load_example_corpus--__codelineno-0-3" name="implicit_word_network.datasets.load_example_corpus--__codelineno-0-3" href="#implicit_word_network.datasets.load_example_corpus--__codelineno-0-3"></a><span class="n">corpus</span> <span class="o">=</span> <span class="n">load_example_corpus</span><span class="p">()</span>
+<a id="implicit_word_network.datasets.load_example_corpus--__codelineno-0-4" name="implicit_word_network.datasets.load_example_corpus--__codelineno-0-4" href="#implicit_word_network.datasets.load_example_corpus--__codelineno-0-4"></a><span class="nb">print</span><span class="p">(</span><span class="nb">len</span><span class="p">(</span><span class="n">corpus</span><span class="p">),</span> <span class="n">corpus</span><span class="p">[</span><span class="mi">0</span><span class="p">]</span><span class="o">.</span><span class="n">text</span><span class="p">[:</span><span class="mi">60</span><span class="p">])</span>
 </code></pre></div>
 </details>
 
@@ -2704,10 +2704,10 @@ next free integer is used when omitted.</p>
     
       
       
-      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.2c215733.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
+      <script id="__config" type="application/json">{"annotate": null, "base": "../..", "features": ["navigation.instant", "navigation.tracking", "navigation.sections", "navigation.expand", "navigation.top", "search.suggest", "search.highlight", "content.code.copy", "content.code.annotate"], "search": "../../assets/javascripts/workers/search.a7633da7.min.js", "tags": null, "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}, "version": null}</script>
     
     
-      <script src="../../assets/javascripts/bundle.d7400e89.min.js"></script>
+      <script src="../../assets/javascripts/bundle.a5f9d56c.min.js"></script>
       
         <script src="https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js"></script>
       
