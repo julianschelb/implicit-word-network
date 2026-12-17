@@ -41,7 +41,8 @@ jobs:
           cache: pip
 
       - name: Install dependencies
-        run: pip install -e ".[dev]"
+        # matplotlib ships type information, so mypy also checks plot_network.
+        run: pip install -e ".[dev,viz]"
 
       - name: Run mypy
         run: mypy src/implicit_word_network/

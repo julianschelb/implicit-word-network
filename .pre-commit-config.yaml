@@ -21,6 +21,7 @@ repos:
           - numpy
           - scipy-stubs
           - types-tqdm
+          - matplotlib
         pass_filenames: false
         entry: mypy src/implicit_word_network/
 
