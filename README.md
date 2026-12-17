@@ -4,7 +4,7 @@
 [![Docs](https://github.com/julianschelb/implicit-word-network/actions/workflows/docs.yml/badge.svg)](https://julianschelb.github.io/implicit-word-network/)
 [![PyPI](https://img.shields.io/pypi/v/implicit-word-network.svg)](https://pypi.org/project/implicit-word-network/)
 [![Python](https://img.shields.io/pypi/pyversions/implicit-word-network.svg)](https://pypi.org/project/implicit-word-network/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/julianschelb/implicit-word-network/blob/main/LICENSE)
 
 **Implicit Word Network** extracts and explores *(contextual) implicit entity
 networks* from text corpora: cooccurrence graphs over named entities and terms
@@ -14,7 +14,7 @@ exploration tools such as [ECCE](https://doi.org/10.1145/3487553.3524237).
 
 Documentation: <https://julianschelb.github.io/implicit-word-network/>
 
-![Entity network extracted from the bundled example corpus](docs/assets/example-network.png)
+![Entity network extracted from the bundled example corpus](https://raw.githubusercontent.com/julianschelb/implicit-word-network/main/docs/assets/example-network.png)
 
 ## Features
 
@@ -124,9 +124,9 @@ class HashtagExtractor(SpanEntityExtractor):
 
 ## Examples and Benchmarks
 
-- [`examples/example.ipynb`](examples/example.ipynb) – executed, offline walkthrough of the whole API
-- [`examples/example.py`](examples/example.py), [`examples/example_gliner.py`](examples/example_gliner.py) – spaCy and GLiNER scripts
-- [`benchmarks/`](benchmarks/) – synthetic corpora, construction throughput and the comparison with 0.0.x
+- [`examples/example.ipynb`](https://github.com/julianschelb/implicit-word-network/blob/main/examples/example.ipynb) – executed, offline walkthrough of the whole API
+- [`examples/example.py`](https://github.com/julianschelb/implicit-word-network/blob/main/examples/example.py), [`examples/example_gliner.py`](https://github.com/julianschelb/implicit-word-network/blob/main/examples/example_gliner.py) – spaCy and GLiNER scripts
+- [`benchmarks/`](https://github.com/julianschelb/implicit-word-network/tree/main/benchmarks) – synthetic corpora, construction throughput and the comparison with 0.0.x
 
 ## Command-Line Interface
 
@@ -145,7 +145,7 @@ implicit-word-network summary documents.txt --top 15
 
 ## Development
 
-See [DEVELOPMENT.md](DEVELOPMENT.md) for setup, testing, linting, docs and the
+See [DEVELOPMENT.md](https://github.com/julianschelb/implicit-word-network/blob/main/DEVELOPMENT.md) for setup, testing, linting, docs and the
 release process.
 
 ```bash
@@ -155,4 +155,4 @@ poe check   # ruff, mypy, pytest
 
 ## License
 
-MIT – see [LICENSE](LICENSE).
+MIT – see [LICENSE](https://github.com/julianschelb/implicit-word-network/blob/main/LICENSE).
