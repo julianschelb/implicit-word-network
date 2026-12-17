@@ -37,7 +37,7 @@ Documentation: <https://julianschelb.github.io/implicit-word-network/>
   implementation of the published definitions and against the original
   0.0.x code; the vectorised builder is 25× faster than the original and
   processes about 1.4 M tokens/s.
-- **Typed, tested, documented** – Python 3.10+, mypy-clean, offline test
+- **Typed, tested, documented** – Python 3.11+, mypy-clean, offline test
   suite, MkDocs Material docs with an executed example notebook.
 
 ## Installation
