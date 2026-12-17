@@ -36,25 +36,27 @@ spacy = [
 ]
 gliner = [
     # GLiNER v2.5 checkpoints (gliner-community/gliner_*-v2.5) need gliner>=0.2.20.
+    # The cap admits every release so far (0.2.30 is the latest); gliner caps
+    # transformers itself (<5.23 in 0.2.30).
     "gliner (>=0.2.20,<0.3.0)",
     "torch (>=2.0.0,<3.0.0)",
 ]
 embeddings = [
-    "sentence-transformers (>=3.0.0,<6.0.0)",
+    "sentence-transformers (>=3.0.0,<7.0.0)",
 ]
 viz = [
     "matplotlib (>=3.7.0,<4.0.0)",
 ]
 pandas = [
-    "pandas (>=2.0.0,<3.0.0)",
+    "pandas (>=2.0.0,<4.0.0)",
 ]
 all = [
     "spacy (>=3.5.0,<4.0.0)",
     "gliner (>=0.2.20,<0.3.0)",
     "torch (>=2.0.0,<3.0.0)",
-    "sentence-transformers (>=3.0.0,<6.0.0)",
+    "sentence-transformers (>=3.0.0,<7.0.0)",
     "matplotlib (>=3.7.0,<4.0.0)",
-    "pandas (>=2.0.0,<3.0.0)",
+    "pandas (>=2.0.0,<4.0.0)",
 ]
 test = [
     "pytest (>=8.0.0,<10.0.0)",
