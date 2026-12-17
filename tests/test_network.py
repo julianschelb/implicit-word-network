@@ -621,6 +621,8 @@ class TestBulkAccessors:
         for doc in docs:
             incremental.add_documents([doc])
             _ = incremental.n_edges  # force compaction in between updates
-        assert abs(incremental.entity_entity_matrix - one_shot.entity_entity_matrix).sum() == 0
+        # Twenty updates sum the weights in a different order than one batch;
+        # older SciPy releases round that differently in the last bits.
+        assert abs(incremental.entity_entity_matrix - one_shot.entity_entity_matrix).sum() < 1e-9
         assert abs(incremental.entity_term_matrix - one_shot.entity_term_matrix).sum() == 0
         assert incremental.entity_counts().tolist() == one_shot.entity_counts().tolist()
