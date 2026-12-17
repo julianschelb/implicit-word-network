@@ -1,6 +1,6 @@
 [project]
 name = "implicit-word-network"
-version = "0.1.0"
+version = "0.2.0"
 description = "Extract and explore (contextual) implicit entity networks from text corpora."
 authors = [
     {name = "Julian Schelb", email = "julian.schelb@uni-konstanz.de"}

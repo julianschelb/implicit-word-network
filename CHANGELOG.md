@@ -2,6 +2,71 @@
 
 <!-- version list -->
 
+## v0.2.0 (2026-12-17)
+
+### Bug Fixes
+
+- Keep torch below 2.16 so the GLiNER extractor still loads
+  ([`9876b27`](https://github.com/julianschelb/implicit-word-network/commit/9876b2751bf9d3a63bfaff538d4089696310e8f8))
+
+- Save plot_network figures drawn into an axes of a subfigure
+  ([`4c4f0e5`](https://github.com/julianschelb/implicit-word-network/commit/4c4f0e53e40f939297ad9d7d497151c2d8fb1d9e))
+
+### Chores
+
+- Move the community files from benchmarks/ to the repository root
+  ([`31ef037`](https://github.com/julianschelb/implicit-word-network/commit/31ef037bb3bdaf074abe46d1c6783c9faf82bcd7))
+
+### Continuous Integration
+
+- Add monthly grouped dependabot updates for pip and GitHub Actions
+  ([`a994067`](https://github.com/julianschelb/implicit-word-network/commit/a9940672c36f55457dd332d83527d416e2f71d30))
+
+- Allow publishing the currently tagged version from the Release workflow
+  ([`7ffa305`](https://github.com/julianschelb/implicit-word-network/commit/7ffa305a5d9efedeaefd68c391f6498e6a99fa57))
+
+- Pin ruff-action to v4.1.0, which has no floating v4 tag
+  ([`6031eb1`](https://github.com/julianschelb/implicit-word-network/commit/6031eb1561545951273b09445fa061c5bb687f65))
+
+- Run the real-model integration tests weekly and on dependency changes
+  ([`f3b8956`](https://github.com/julianschelb/implicit-word-network/commit/f3b89563cbc8afb28edd15ebc307abebe8900929))
+
+- Type-check with matplotlib installed so mypy also checks plot_network
+  ([`e216587`](https://github.com/julianschelb/implicit-word-network/commit/e2165876f219777b63c9ba735a12cc0ab050eda3))
+
+- Update the GitHub Actions, ruff 0.17 and the pre-commit hooks
+  ([`ae83764`](https://github.com/julianschelb/implicit-word-network/commit/ae83764fb13fe5fb87e1bef04c042a3f2aebb5a9))
+
+### Documentation
+
+- Describe the PyPI deployment approval step
+  ([`1102f60`](https://github.com/julianschelb/implicit-word-network/commit/1102f609e21ed47c7f7e27f0797e83ff445d3f81))
+
+- Use absolute links in the README so the figure and links work on PyPI
+  ([`fd21452`](https://github.com/julianschelb/implicit-word-network/commit/fd214524cb27a8243d53775b8590db002a8434c4))
+
+### Features
+
+- Require Python 3.11 or newer and support Python 3.14
+  ([`966691e`](https://github.com/julianschelb/implicit-word-network/commit/966691e825a5e3c2397b63a1d4de2eedddb2eb37))
+
+- Support pandas 3 and sentence-transformers 6
+  ([`56a7470`](https://github.com/julianschelb/implicit-word-network/commit/56a747047d156412f0ad9fc2db88c079b6361e95))
+
+### Refactoring
+
+- **viz**: Redesign plot_network defaults and the documentation figure
+  ([`e21796a`](https://github.com/julianschelb/implicit-word-network/commit/e21796a3449e1cbf85561c568242798748d88576))
+
+### Testing
+
+- Compare incrementally built weights with a float tolerance
+  ([`5a84879`](https://github.com/julianschelb/implicit-word-network/commit/5a84879efa802eb8919feb0f034a33dde1a92b0f))
+
+- Cover bulk accessors, chunked iteration, caches and spaCy max_length
+  ([`04e9a16`](https://github.com/julianschelb/implicit-word-network/commit/04e9a16cbf819ecc32942b8753bf2ad05e1f93cd))
+
+
 ## v0.1.0 (2026-09-28)
 
 Complete rewrite of the package as a typed, modular library.
