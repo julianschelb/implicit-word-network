@@ -34,7 +34,7 @@ poe test
 # With coverage report
 poe test-cov
 
-# Integration tests that download real models (GLiNER v2.5)
+# Integration tests that download real models (GLiNER v2.5, sentence-transformers)
 poe test-integration
 ```
 
@@ -87,6 +87,10 @@ poe docs-build    # one-off strict build into site/
 | `ci.yml` | push / PR | Ruff lint + format check, mypy (3.12), pytest on Python 3.11–3.14, distribution build |
 | `docs.yml` | push / PR | `mkdocs build --strict`; deploys to GitHub Pages on pushes to `main`/`master` |
 | `release.yml` | after CI on `main` | semantic-release: version bump, changelog, tag, GitHub release; then PyPI publish via Trusted Publishing |
+| `integration.yml` | weekly (Mondays), by hand, PRs that touch dependencies or model wrappers | `pytest -m integration` with real GLiNER and sentence-transformer models on the CPU (Python 3.11 and 3.14) |
+
+Dependabot (`.github/dependabot.yml`) opens grouped pull requests for the
+GitHub Actions and the Python dependencies once a month.
 
 ## Semantic Versioning & Releases
 
