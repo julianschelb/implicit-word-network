@@ -4,7 +4,7 @@ This document covers setup and workflows for contributing to Implicit Word Netwo
 
 ## Prerequisites
 
-- Python 3.10 - 3.13
+- Python 3.11 - 3.14
 - pip (or uv / poetry)
 
 ## Installation
@@ -84,7 +84,7 @@ poe docs-build    # one-off strict build into site/
 
 | Workflow | Trigger | What it does |
 |---|---|---|
-| `ci.yml` | push / PR | Ruff lint + format check, mypy (3.12), pytest on Python 3.10–3.13, distribution build |
+| `ci.yml` | push / PR | Ruff lint + format check, mypy (3.12), pytest on Python 3.11–3.14, distribution build |
 | `docs.yml` | push / PR | `mkdocs build --strict`; deploys to GitHub Pages on pushes to `main`/`master` |
 | `release.yml` | after CI on `main` | semantic-release: version bump, changelog, tag, GitHub release; then PyPI publish via Trusted Publishing |
 

@@ -36,7 +36,7 @@ See [DEVELOPMENT.md](DEVELOPMENT.md) for the full tool reference.
 
 ## Code style
 
-- Python 3.10+, fully type-annotated public API (mypy runs in CI).
+- Python 3.11+, fully type-annotated public API (mypy runs in CI).
 - Google-style docstrings with an `Example:` block for public classes.
 - Optional dependencies are imported lazily inside the class/function that
   needs them and reported through `_utils.require`.

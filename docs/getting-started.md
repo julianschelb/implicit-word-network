@@ -6,7 +6,7 @@ This guide walks through installing the package and building a first network.
 
 ### Prerequisites
 
-- Python 3.10 or higher
+- Python 3.11 or higher
 - pip package manager
 
 ### Installing from PyPI
