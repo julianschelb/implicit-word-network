@@ -242,7 +242,10 @@ def plot_network(
         ax.set_title(title, loc="left", fontsize=font_size + 2.5, color=TEXT_PRIMARY, pad=10)
 
     if output_path:
-        figure.savefig(output_path, bbox_inches="tight", dpi=160, facecolor=SURFACE)
+        # ``ax.figure`` is a SubFigure when ``ax`` belongs to one; only the
+        # root figure can be saved.
+        root: Any = getattr(figure, "figure", figure)
+        root.savefig(output_path, bbox_inches="tight", dpi=160, facecolor=SURFACE)
     if show:
         plt.show()
     return ax

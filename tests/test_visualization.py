@@ -25,6 +25,14 @@ class TestPlotNetwork:
         assert output.exists() and output.stat().st_size > 0
         matplotlib.pyplot.close("all")
 
+    def test_save_axes_of_subfigure(self, network, tmp_path):
+        figure = matplotlib.pyplot.figure()
+        ax = figure.subfigures(1, 2)[0].subplots()
+        output = tmp_path / "sub.png"
+        assert plot_network(network, ax=ax, output_path=str(output)) is ax
+        assert output.exists() and output.stat().st_size > 0
+        matplotlib.pyplot.close("all")
+
     def test_missing_dependency_message(self, network):
         from unittest.mock import patch
 
