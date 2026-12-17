@@ -53,7 +53,9 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install torch --index-url "$TORCH_INDEX_URL"
+          # CPU torch within the range the gliner extra allows
+          TORCH_SPEC=$(python -c "import tomllib; d = tomllib.load(open('pyproject.toml', 'rb')); print(next(r for r in d['project']['optional-dependencies']['gliner'] if r.startswith('torch')))")
+          pip install "$TORCH_SPEC" --index-url "$TORCH_INDEX_URL"
           pip install -e ".[gliner,embeddings,test]"
           pip freeze | grep -iE "^(torch|transformers|gliner|sentence-transformers|huggingface-hub|numpy)=="
 
