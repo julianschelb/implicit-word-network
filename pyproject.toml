@@ -36,10 +36,12 @@ spacy = [
 ]
 gliner = [
     # GLiNER v2.5 checkpoints (gliner-community/gliner_*-v2.5) need gliner>=0.2.20.
-    # The cap admits every release so far (0.2.30 is the latest); gliner caps
-    # transformers itself (<5.23 in 0.2.30).
+    # The cap admits every release so far (0.2.30 is the latest).
     "gliner (>=0.2.20,<0.3.0)",
-    "torch (>=2.0.0,<3.0.0)",
+    # torch 2.16 removed torch.jit.script, which transformers <5.23 calls when
+    # GLiNER imports DeBERTa-v2, and gliner 0.2.30 requires transformers <5.23.
+    # Lift the cap once gliner admits transformers 5.23.
+    "torch (>=2.0.0,<2.16.0)",
 ]
 embeddings = [
     "sentence-transformers (>=3.0.0,<7.0.0)",
@@ -53,7 +55,7 @@ pandas = [
 all = [
     "spacy (>=3.5.0,<4.0.0)",
     "gliner (>=0.2.20,<0.3.0)",
-    "torch (>=2.0.0,<3.0.0)",
+    "torch (>=2.0.0,<2.16.0)",
     "sentence-transformers (>=3.0.0,<7.0.0)",
     "matplotlib (>=3.7.0,<4.0.0)",
     "pandas (>=2.0.0,<4.0.0)",
