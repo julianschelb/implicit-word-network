@@ -11,8 +11,7 @@ authors:
 license: MIT
 repository-code: "https://github.com/julianschelb/implicit-word-network"
 url: "https://julianschelb.github.io/implicit-word-network/"
-version: 0.1.0
-date-released: 2026-09-28
+version: 0.2.0
 keywords:
   - implicit entity networks
   - cooccurrence networks
